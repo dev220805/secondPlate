@@ -481,9 +481,3 @@ that pings `/health` every ~10 minutes to keep it responsive during demos.
   timestamps on every boot — so browse/map never go stale — while donors, history,
   impact and user accounts are left untouched.
 
----
-
-## 📜 License
-
-MIT — synthetic data only; conversion factors are reasonable public estimates
-for demonstration, not audited figures.
